@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les idées des philosophes & leurs oppositions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Archivo:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1c2230;--paper:#f3f1ea;--card:#fffdf7;--line:#e2ddcf;--muted:#6b6f7a;
+    --idea:#1f5e8c;--idea-bg:#e7f0f8;
+    --clash:#b03a2e;--clash-bg:#f7e7e3;
+    --hot:#c0392b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Newsreader',Georgia,serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:60px}
+  .wrap{max-width:780px;margin:0 auto;padding:0 18px}
+  header{padding:44px 18px 24px;border-bottom:2px solid var(--ink)}
+  header .wrap{padding:0}
+  .eyebrow{font-family:'Archivo',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--hot)}
+  h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:2.3rem;line-height:1.04;letter-spacing:-.02em;margin:.2em 0 .35em}
+  .sub{font-size:1.06rem;color:var(--muted);max-width:60ch}
+  nav{position:sticky;top:0;z-index:20;background:rgba(243,241,234,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:11px 0}
+  nav .wrap{display:flex;gap:7px;overflow-x:auto;padding-bottom:2px}
+  nav a{flex:0 0 auto;font-family:'Archivo',sans-serif;font-weight:600;font-size:.8rem;text-decoration:none;color:var(--ink);border:1.5px solid var(--ink);border-radius:20px;padding:5px 13px;white-space:nowrap;transition:.15s}
+  nav a:hover{background:var(--ink);color:var(--paper)}
+  nav a.hot{border-color:var(--hot);color:var(--hot)}
+  .fiche{background:var(--card);border:1.5px solid var(--line);border-radius:10px;margin:24px 0;padding:24px 24px 26px;scroll-margin-top:64px;box-shadow:0 2px 0 var(--line)}
+  .fiche.spotlight{border:2px solid var(--hot);box-shadow:0 2px 0 #e7c3bd}
+  .fiche h2{font-family:'Archivo',sans-serif;font-weight:800;font-size:1.7rem;border-bottom:1.5px solid var(--line);padding-bottom:12px;margin-bottom:16px}
+  .auteur{margin-bottom:14px;padding-left:14px;border-left:3px solid var(--idea)}
+  .auteur .nom{font-family:'Archivo',sans-serif;font-weight:700;font-size:1.02rem}
+  .auteur .idee{font-size:1.03rem;margin-top:2px}
+  .auteur .vraie{font-size:.95rem;color:var(--idea);margin-top:4px;font-style:italic}
+  .auteur .vraie b{font-style:normal;font-family:'Archivo',sans-serif;font-weight:600;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;background:var(--idea-bg);color:var(--idea);padding:2px 7px;border-radius:3px;margin-right:6px;font-style:normal}
+  .clash{margin-top:18px;background:var(--clash-bg);border-radius:8px;padding:14px 16px}
+  .clash .lab{font-family:'Archivo',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--clash);display:block;margin-bottom:6px}
+  .clash p{font-size:1rem;margin-bottom:6px}
+  .clash p:last-child{margin-bottom:0}
+  .clash .vs{font-family:'Archivo',sans-serif;font-weight:700;color:var(--clash)}
+  .howto{background:#fdf3c4;border-radius:8px;padding:16px 18px;margin:24px 0;font-size:1.02rem}
+  .howto b{font-family:'Archivo',sans-serif}
+  footer{text-align:center;font-family:'Archivo',sans-serif;font-size:.82rem;color:var(--muted);padding:28px 18px 0}
+  @media (max-width:560px){h1{font-size:1.85rem}.fiche{padding:20px 16px}.fiche h2{font-size:1.45rem}}
+  @media print{nav{display:none}body{background:#fff}.fiche{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Mobiliser un auteur sans rien inventer</div>
+    <h1>Les idées des philosophes<br>& qui s'oppose à qui</h1>
+    <p class="sub">Pour chaque notion : l'idée-force de chaque auteur (à reformuler avec tes mots), une formule authentique quand elle existe, et les lignes de fracture entre eux. Ce sont ces oppositions qui font tes parties en question C.</p>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#h-technique" class="hot">Technique ⚡</a>
+    <a href="#h-liberte">Liberté</a>
+    <a href="#h-verite">Vérité</a>
+    <a href="#h-justice">Justice</a>
+    <a href="#h-nature">Nature</a>
+    <a href="#h-art">Art</a>
+    <a href="#h-religion">Religion</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <div class="howto">
+    <b>Comment t'en servir.</b> Tu n'écris jamais une phrase entre guillemets que tu inventes. Tu introduis l'idée par « Pour X… », « Selon X… », « X soutient que… », puis tu la reformules avec tes mots. Les guillemets sont réservés aux formules marquées <b>FORMULE</b> ci-dessous : elles sont authentiques et courtes. Une opposition entre deux auteurs = une question C déjà structurée (thèse / objection).
+  </div>
+
+  <!-- TECHNIQUE -->
+  <section class="fiche spotlight" id="h-technique">
+    <h2>La technique ⚡</h2>
+    <div class="auteur"><div class="nom">Platon (mythe de Prométhée)</div><div class="idee">L'homme naît démuni, sans défense naturelle ; la technique compense ce manque. Elle est le propre de l'homme, ce qui lui permet de survivre.</div></div>
+    <div class="auteur"><div class="nom">Descartes</div><div class="idee">La science doit être pratique et utile : par elle, l'homme se rend maître de la nature pour son bien-être et sa santé. Vision optimiste et conquérante.</div><div class="vraie"><b>Formule</b> « comme maîtres et possesseurs de la nature »</div></div>
+    <div class="auteur"><div class="nom">Bergson</div><div class="idee">L'homme est d'abord un fabricant : l'intelligence est née pour fabriquer des outils. La technique prolonge l'intelligence humaine.</div><div class="vraie"><b>Formule</b> l'homme comme « Homo faber »</div></div>
+    <div class="auteur"><div class="nom">Heidegger</div><div class="idee">La technique moderne est dangereuse non par ses machines, mais par le regard qu'elle impose : elle réduit la nature, et l'homme lui-même, à un stock de ressources exploitables.</div></div>
+    <div class="auteur"><div class="nom">Hans Jonas</div><div class="idee">La puissance technique moderne est devenue si grande qu'elle menace l'avenir de l'humanité ; il faut donc un nouveau principe de responsabilité envers les générations futures.</div></div>
+    <div class="clash">
+      <span class="lab">Les fractures à exploiter</span>
+      <p><span class="vs">Descartes contre Heidegger / Jonas.</span> Descartes voit la maîtrise de la nature comme un progrès souhaitable ; Heidegger et Jonas y voient une menace. C'est l'opposition reine pour une question C sur la technique.</p>
+      <p><span class="vs">Bergson contre Heidegger.</span> Pour Bergson la technique est l'expression naturelle de l'intelligence humaine ; pour Heidegger elle finit par déposséder l'homme de son rapport au monde.</p>
+    </div>
+  </section>
+
+  <!-- LIBERTÉ -->
+  <section class="fiche" id="h-liberte">
+    <h2>La liberté</h2>
+    <div class="auteur"><div class="nom">Descartes</div><div class="idee">L'homme possède un libre arbitre, marque de sa ressemblance avec Dieu. La vraie liberté n'est pas l'indifférence mais le choix éclairé par la raison.</div></div>
+    <div class="auteur"><div class="nom">Spinoza</div><div class="idee">Le libre arbitre est une illusion. L'homme se croit libre seulement parce qu'il ignore les causes qui le déterminent. La vraie liberté, c'est comprendre cette nécessité.</div></div>
+    <div class="auteur"><div class="nom">Kant</div><div class="idee">Être libre, c'est être autonome : obéir à une loi qu'on se donne soi-même par la raison, et non à ses impulsions. La liberté est inséparable du devoir moral.</div></div>
+    <div class="auteur"><div class="nom">Sartre</div><div class="idee">L'homme est entièrement libre et responsable de ce qu'il fait de lui-même ; aucune « nature humaine » ne le détermine. Se cacher cette liberté, c'est la mauvaise foi.</div><div class="vraie"><b>Formule</b> « l'homme est condamné à être libre »</div></div>
+    <div class="clash">
+      <span class="lab">Les fractures à exploiter</span>
+      <p><span class="vs">Descartes / Sartre contre Spinoza.</span> Les premiers affirment le libre arbitre ; Spinoza le nie au nom du déterminisme. Tout débat sur « sommes-nous vraiment libres ? » se construit sur cette opposition.</p>
+      <p><span class="vs">Sartre contre Kant.</span> Pour Sartre la liberté est sans règle préalable (on s'invente) ; pour Kant la liberté n'a de sens que soumise à la loi morale rationnelle.</p>
+    </div>
+  </section>
+
+  <!-- VÉRITÉ -->
+  <section class="fiche" id="h-verite">
+    <h2>La vérité</h2>
+    <div class="auteur"><div class="nom">Platon</div><div class="idee">La vérité n'est pas dans les apparences sensibles mais dans les Idées, accessibles à la raison. Il faut se détourner du monde trompeur des sens (allégorie de la caverne).</div></div>
+    <div class="auteur"><div class="nom">Descartes</div><div class="idee">On atteint la vérité par le doute méthodique : en rejetant tout ce qui peut être mis en doute, on trouve une première certitude indubitable, le « je pense ».</div><div class="vraie"><b>Formule</b> « je pense donc je suis » (cogito)</div></div>
+    <div class="auteur"><div class="nom">Karl Popper</div><div class="idee">Une affirmation n'est scientifique que si elle peut être réfutée par l'expérience. La vérité scientifique n'est jamais définitive : elle reste toujours provisoire.</div></div>
+    <div class="auteur"><div class="nom">Nietzsche</div><div class="idee">Il n'existe pas de vérité absolue et désintéressée ; ce que nous appelons « vérités » sont des interprétations utiles à la vie, devenues des habitudes.</div></div>
+    <div class="clash">
+      <span class="lab">Les fractures à exploiter</span>
+      <p><span class="vs">Platon / Descartes contre Nietzsche.</span> Les premiers cherchent une vérité absolue et certaine ; Nietzsche conteste qu'une telle vérité existe. Opposition idéale pour « peut-on atteindre la vérité ? ».</p>
+      <p><span class="vs">Descartes contre Popper.</span> Descartes cherche une certitude définitive ; Popper soutient que la science avance justement parce qu'aucune vérité n'y est définitive.</p>
+    </div>
+  </section>
+
+  <!-- JUSTICE -->
+  <section class="fiche" id="h-justice">
+    <h2>La justice</h2>
+    <div class="auteur"><div class="nom">Aristote</div><div class="idee">La justice consiste à donner à chacun selon ce qui lui revient. L'équité corrige la loi quand sa généralité produit une injustice dans un cas concret.</div></div>
+    <div class="auteur"><div class="nom">Hobbes</div><div class="idee">Sans État, les hommes sont en guerre les uns contre les autres. Le juste et l'injuste n'existent qu'à partir du moment où un pouvoir commun fait respecter des lois.</div><div class="vraie"><b>Formule</b> « l'homme est un loup pour l'homme »</div></div>
+    <div class="auteur"><div class="nom">Rousseau</div><div class="idee">La justice légitime ne vient pas de la force mais d'un contrat : les citoyens obéissent à des lois qu'ils se sont eux-mêmes données (volonté générale).</div></div>
+    <div class="auteur"><div class="nom">John Rawls</div><div class="idee">Une société est juste si ses règles sont celles qu'on choisirait sans connaître à l'avance sa propre place dans cette société (voile d'ignorance).</div></div>
+    <div class="clash">
+      <span class="lab">Les fractures à exploiter</span>
+      <p><span class="vs">La justice contre la loi.</span> Aristote (équité) et Rousseau (légitimité) permettent de soutenir qu'une loi peut être légale sans être juste — contre l'idée que « ce qui est légal est juste ».</p>
+      <p><span class="vs">Hobbes contre Rousseau.</span> Pour Hobbes la justice naît de la force d'un pouvoir qui s'impose ; pour Rousseau elle naît de l'accord libre des citoyens.</p>
+    </div>
+  </section>
+
+  <!-- NATURE -->
+  <section class="fiche" id="h-nature">
+    <h2>La nature</h2>
+    <div class="auteur"><div class="nom">Aristote</div><div class="idee">La nature est organisée par une finalité : chaque être tend vers sa fin propre. Rien dans la nature n'est inutile ou produit par hasard.</div></div>
+    <div class="auteur"><div class="nom">Descartes</div><div class="idee">La nature n'est pas un organisme finalisé mais une mécanique : on peut la connaître comme une machine, donc la maîtriser et l'utiliser.</div></div>
+    <div class="auteur"><div class="nom">Rousseau</div><div class="idee">À l'état de nature, l'homme est bon, libre et autosuffisant. C'est la vie en société qui le dénature et crée les inégalités.</div></div>
+    <div class="auteur"><div class="nom">Hans Jonas</div><div class="idee">La nature n'est plus une réserve inépuisable : sa fragilité, révélée par la technique moderne, nous impose le devoir de la protéger.</div></div>
+    <div class="clash">
+      <span class="lab">Les fractures à exploiter</span>
+      <p><span class="vs">Aristote contre Descartes.</span> Nature pleine de sens et de finalité (Aristote) contre nature-machine sans but, simple objet de maîtrise (Descartes). Cœur du rapport nature / technique.</p>
+      <p><span class="vs">Descartes contre Jonas.</span> Maîtriser la nature comme un progrès (Descartes) contre la protéger comme un devoir (Jonas).</p>
+    </div>
+  </section>
+
+  <!-- ART -->
+  <section class="fiche" id="h-art">
+    <h2>L'art</h2>
+    <div class="auteur"><div class="nom">Platon</div><div class="idee">L'art n'est qu'une imitation des apparences, une copie de copie. Il flatte les sens et éloigne de la vérité ; il est donc suspect.</div></div>
+    <div class="auteur"><div class="nom">Aristote</div><div class="idee">L'imitation artistique a une valeur : elle nous fait connaître et nous procure un plaisir, voire une purge des émotions (la catharsis au théâtre).</div></div>
+    <div class="auteur"><div class="nom">Kant</div><div class="idee">Le beau procure un plaisir « désintéressé » : on l'apprécie sans en attendre d'utilité. Ce jugement prétend pourtant valoir pour tous.</div></div>
+    <div class="auteur"><div class="nom">Hegel</div><div class="idee">L'art n'est pas une simple copie du réel : il rend sensible une idée, il exprime l'esprit d'une époque et d'un peuple.</div></div>
+    <div class="clash">
+      <span class="lab">Les fractures à exploiter</span>
+      <p><span class="vs">Platon contre Aristote.</span> L'imitation comme illusion trompeuse (Platon) contre l'imitation comme source de connaissance et de plaisir (Aristote).</p>
+      <p><span class="vs">Platon contre Hegel.</span> L'art éloigne de la vérité (Platon) contre l'art comme expression sensible d'une vérité spirituelle (Hegel).</p>
+    </div>
+  </section>
+
+  <!-- RELIGION -->
+  <section class="fiche" id="h-religion">
+    <h2>La religion</h2>
+    <div class="auteur"><div class="nom">Pascal</div><div class="idee">La raison a ses limites ; certaines vérités relèvent du cœur, pas de la démonstration. Croire en Dieu peut être un choix raisonnable (le pari).</div><div class="vraie"><b>Formule</b> « le cœur a ses raisons que la raison ne connaît point »</div></div>
+    <div class="auteur"><div class="nom">Kant</div><div class="idee">On ne peut ni prouver ni réfuter l'existence de Dieu. La religion a un sens moral : elle soutient notre conduite, sans relever du savoir.</div></div>
+    <div class="auteur"><div class="nom">Marx</div><div class="idee">La religion est une consolation illusoire qui apaise la souffrance des opprimés tout en les détournant de changer leur condition réelle.</div><div class="vraie"><b>Formule</b> la religion, « opium du peuple »</div></div>
+    <div class="auteur"><div class="nom">Durkheim</div><div class="idee">Au-delà des croyances, la religion a une fonction sociale : par ses rites, elle renforce la cohésion du groupe et crée du lien entre les hommes.</div></div>
+    <div class="clash">
+      <span class="lab">Les fractures à exploiter</span>
+      <p><span class="vs">Pascal contre Marx.</span> La foi comme accès à une vérité supérieure (Pascal) contre la religion comme illusion au service d'un ordre social (Marx).</p>
+      <p><span class="vs">Foi contre raison.</span> Pascal (le cœur dépasse la raison) face à l'exigence rationnelle qui veut tout prouver : c'est l'axe central de presque tout sujet sur la religion.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Reformule les idées avec tes mots · guillemets réservés aux formules authentiques · une opposition = une partie de question C.
+  </div>
+</footer>
+
+</body>
+</html>
